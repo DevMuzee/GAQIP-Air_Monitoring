@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: mart_city_pollution_rank
+    columns:
+      - name: city_name
+        tests:
+          - not_null
+
+      - name: avg_pm25
+        tests:
+          - not_null
+
+  - name: mart_comfort_leaderboard
+    columns:
+      - name: avg_comfort
+        tests:
+          - not_null

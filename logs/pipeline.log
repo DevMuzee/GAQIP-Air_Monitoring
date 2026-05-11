@@ -1,0 +1,526 @@
+2026-04-25 00:19:34,420 | INFO | Starting ETL pipeline
+2026-04-25 00:19:38,424 | ERROR | Pipeline failed: Invalid file path or buffer object type: <class 'NoneType'>
+2026-04-25 00:31:22,494 | INFO | Starting ETL pipeline
+2026-04-25 00:31:22,571 | INFO | Extraction completed
+2026-04-25 00:31:22,612 | INFO | Transformation completed
+2026-04-25 00:31:22,612 | ERROR | Pipeline failed: name 'user' is not defined
+2026-04-25 00:34:32,025 | INFO | Starting ETL pipeline
+2026-04-25 00:34:32,062 | INFO | Extraction completed
+2026-04-25 00:34:32,090 | INFO | Transformation completed
+2026-04-25 00:34:37,021 | ERROR | Pipeline failed: (psycopg2.errors.InvalidSchemaName) schema "raw" does not exist
+LINE 2: CREATE TABLE raw.weather_air_quality (
+                     ^
+
+[SQL: 
+CREATE TABLE raw.weather_air_quality (
+	collection_time_utc TEXT, 
+	source_weather TEXT, 
+	source_air TEXT, 
+	source_city_selection TEXT, 
+	units_weather TEXT, 
+	country_code TEXT, 
+	country_name TEXT, 
+	country_capital TEXT, 
+	country_population BIGINT, 
+	continent TEXT, 
+	city_name TEXT, 
+	city_name_ascii TEXT, 
+	city_population BIGINT, 
+	population_rank_in_country BIGINT, 
+	city_timezone_geonames TEXT, 
+	geonames_feature_code TEXT, 
+	city_dem BIGINT, 
+	geonameid BIGINT, 
+	geonames_modification_date TEXT, 
+	geo_lat FLOAT(53), 
+	geo_lon FLOAT(53), 
+	weather_id BIGINT, 
+	weather_main TEXT, 
+	weather_description TEXT, 
+	weather_icon TEXT, 
+	temp FLOAT(53), 
+	feels_like FLOAT(53), 
+	temp_min FLOAT(53), 
+	temp_max FLOAT(53), 
+	pressure BIGINT, 
+	humidity BIGINT, 
+	sea_level BIGINT, 
+	grnd_level BIGINT, 
+	visibility BIGINT, 
+	wind_speed FLOAT(53), 
+	wind_deg BIGINT, 
+	wind_gust FLOAT(53), 
+	clouds_all BIGINT, 
+	rain_1h FLOAT(53), 
+	rain_3h FLOAT(53), 
+	snow_1h FLOAT(53), 
+	snow_3h FLOAT(53), 
+	timezone_shift_seconds BIGINT, 
+	weather_time_unix BIGINT, 
+	weather_time_utc TEXT, 
+	sunrise_unix BIGINT, 
+	sunrise_utc TEXT, 
+	sunset_unix BIGINT, 
+	sunset_utc TEXT, 
+	station_country TEXT, 
+	station_type TEXT, 
+	city_id_openweather BIGINT, 
+	city_name_api TEXT, 
+	cod BIGINT, 
+	wind_compass TEXT, 
+	is_daytime BIGINT, 
+	temp_category TEXT, 
+	comfort_proxy FLOAT(53), 
+	has_rain BIGINT, 
+	has_snow BIGINT, 
+	air_time_unix BIGINT, 
+	air_time_utc TEXT, 
+	aqi BIGINT, 
+	pm2_5 FLOAT(53), 
+	pm10 FLOAT(53), 
+	co FLOAT(53), 
+	no FLOAT(53), 
+	no2 FLOAT(53), 
+	o3 FLOAT(53), 
+	so2 FLOAT(53), 
+	nh3 FLOAT(53), 
+	aqi_label TEXT, 
+	pm25_category TEXT, 
+	weather_datetime_utc TEXT, 
+	air_datetime_utc TEXT, 
+	year BIGINT, 
+	month BIGINT, 
+	day BIGINT, 
+	hour BIGINT, 
+	day_of_week BIGINT, 
+	is_weekend BIGINT, 
+	season TEXT, 
+	temp_humidity_interaction FLOAT(53), 
+	wind_pm25_interaction FLOAT(53), 
+	pressure_temp_interaction FLOAT(53), 
+	target_aqi_class BIGINT, 
+	target_pm25 FLOAT(53), 
+	target_pm10 FLOAT(53)
+)
+
+]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-04-25 00:39:21,434 | INFO | Starting ETL pipeline
+2026-04-25 00:39:21,473 | INFO | Extraction completed
+2026-04-25 00:39:21,502 | INFO | Transformation completed
+2026-04-25 00:39:22,375 | INFO | Data loaded into raw schema
+2026-04-25 00:39:22,376 | INFO | ETL pipeline successfully completed
+2026-04-26 00:18:25,285 | INFO | Starting ETL pipeline
+2026-04-26 00:18:25,304 | INFO | Extraction completed
+2026-04-26 00:18:25,326 | INFO | Transformation completed
+2026-04-26 00:18:29,424 | ERROR | Pipeline failed: (psycopg2.OperationalError) connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-26 00:23:00,889 | INFO | Starting ETL pipeline
+2026-04-26 00:23:00,916 | INFO | Extraction completed
+2026-04-26 00:23:00,936 | INFO | Transformation completed
+2026-04-26 00:23:05,043 | ERROR | Pipeline failed: (psycopg2.OperationalError) connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-26 00:26:30,012 | INFO | Starting ETL pipeline
+2026-04-26 00:26:30,031 | INFO | Extraction completed
+2026-04-26 00:26:30,050 | INFO | Transformation completed
+2026-04-26 00:26:34,313 | ERROR | Pipeline failed: (psycopg2.OperationalError) connection to server at "localhost" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+connection to server at "localhost" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-26 00:33:06,043 | INFO | Starting ETL pipeline
+2026-04-26 00:33:06,070 | INFO | Extraction completed
+2026-04-26 00:33:06,098 | INFO | Transformation completed
+2026-04-26 00:33:12,800 | ERROR | Pipeline failed: (psycopg2.OperationalError) connection to server at "localhost" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+connection to server at "localhost" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-26 10:30:40,994 | INFO | Starting ETL pipeline
+2026-04-26 10:30:41,016 | INFO | Extraction completed
+2026-04-26 10:30:41,035 | INFO | Transformation completed
+2026-04-26 10:30:45,241 | ERROR | Pipeline failed: (psycopg2.errors.InvalidSchemaName) schema "raw" does not exist
+LINE 2: CREATE TABLE raw.weather_air_quality (
+                     ^
+
+[SQL: 
+CREATE TABLE raw.weather_air_quality (
+	collection_time_utc TEXT, 
+	source_weather TEXT, 
+	source_air TEXT, 
+	source_city_selection TEXT, 
+	units_weather TEXT, 
+	country_code TEXT, 
+	country_name TEXT, 
+	country_capital TEXT, 
+	country_population BIGINT, 
+	continent TEXT, 
+	city_name TEXT, 
+	city_name_ascii TEXT, 
+	city_population BIGINT, 
+	population_rank_in_country BIGINT, 
+	city_timezone_geonames TEXT, 
+	geonames_feature_code TEXT, 
+	city_dem BIGINT, 
+	geonameid BIGINT, 
+	geonames_modification_date TEXT, 
+	geo_lat FLOAT(53), 
+	geo_lon FLOAT(53), 
+	weather_id BIGINT, 
+	weather_main TEXT, 
+	weather_description TEXT, 
+	weather_icon TEXT, 
+	temp FLOAT(53), 
+	feels_like FLOAT(53), 
+	temp_min FLOAT(53), 
+	temp_max FLOAT(53), 
+	pressure BIGINT, 
+	humidity BIGINT, 
+	sea_level BIGINT, 
+	grnd_level BIGINT, 
+	visibility BIGINT, 
+	wind_speed FLOAT(53), 
+	wind_deg BIGINT, 
+	wind_gust FLOAT(53), 
+	clouds_all BIGINT, 
+	rain_1h FLOAT(53), 
+	rain_3h FLOAT(53), 
+	snow_1h FLOAT(53), 
+	snow_3h FLOAT(53), 
+	timezone_shift_seconds BIGINT, 
+	weather_time_unix BIGINT, 
+	weather_time_utc TEXT, 
+	sunrise_unix BIGINT, 
+	sunrise_utc TEXT, 
+	sunset_unix BIGINT, 
+	sunset_utc TEXT, 
+	station_country TEXT, 
+	station_type TEXT, 
+	city_id_openweather BIGINT, 
+	city_name_api TEXT, 
+	cod BIGINT, 
+	wind_compass TEXT, 
+	is_daytime BIGINT, 
+	temp_category TEXT, 
+	comfort_proxy FLOAT(53), 
+	has_rain BIGINT, 
+	has_snow BIGINT, 
+	air_time_unix BIGINT, 
+	air_time_utc TEXT, 
+	aqi BIGINT, 
+	pm2_5 FLOAT(53), 
+	pm10 FLOAT(53), 
+	co FLOAT(53), 
+	no FLOAT(53), 
+	no2 FLOAT(53), 
+	o3 FLOAT(53), 
+	so2 FLOAT(53), 
+	nh3 FLOAT(53), 
+	aqi_label TEXT, 
+	pm25_category TEXT, 
+	weather_datetime_utc TEXT, 
+	air_datetime_utc TEXT, 
+	year BIGINT, 
+	month BIGINT, 
+	day BIGINT, 
+	hour BIGINT, 
+	day_of_week BIGINT, 
+	is_weekend BIGINT, 
+	season TEXT, 
+	temp_humidity_interaction FLOAT(53), 
+	wind_pm25_interaction FLOAT(53), 
+	pressure_temp_interaction FLOAT(53), 
+	target_aqi_class BIGINT, 
+	target_pm25 FLOAT(53), 
+	target_pm10 FLOAT(53)
+)
+
+]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-04-26 10:31:44,679 | INFO | Starting ETL pipeline
+2026-04-26 10:31:44,700 | INFO | Extraction completed
+2026-04-26 10:31:44,721 | INFO | Transformation completed
+2026-04-26 10:31:48,920 | ERROR | Pipeline failed: (psycopg2.errors.InvalidSchemaName) schema "raw" does not exist
+LINE 2: CREATE TABLE raw.weather_air_quality (
+                     ^
+
+[SQL: 
+CREATE TABLE raw.weather_air_quality (
+	collection_time_utc TEXT, 
+	source_weather TEXT, 
+	source_air TEXT, 
+	source_city_selection TEXT, 
+	units_weather TEXT, 
+	country_code TEXT, 
+	country_name TEXT, 
+	country_capital TEXT, 
+	country_population BIGINT, 
+	continent TEXT, 
+	city_name TEXT, 
+	city_name_ascii TEXT, 
+	city_population BIGINT, 
+	population_rank_in_country BIGINT, 
+	city_timezone_geonames TEXT, 
+	geonames_feature_code TEXT, 
+	city_dem BIGINT, 
+	geonameid BIGINT, 
+	geonames_modification_date TEXT, 
+	geo_lat FLOAT(53), 
+	geo_lon FLOAT(53), 
+	weather_id BIGINT, 
+	weather_main TEXT, 
+	weather_description TEXT, 
+	weather_icon TEXT, 
+	temp FLOAT(53), 
+	feels_like FLOAT(53), 
+	temp_min FLOAT(53), 
+	temp_max FLOAT(53), 
+	pressure BIGINT, 
+	humidity BIGINT, 
+	sea_level BIGINT, 
+	grnd_level BIGINT, 
+	visibility BIGINT, 
+	wind_speed FLOAT(53), 
+	wind_deg BIGINT, 
+	wind_gust FLOAT(53), 
+	clouds_all BIGINT, 
+	rain_1h FLOAT(53), 
+	rain_3h FLOAT(53), 
+	snow_1h FLOAT(53), 
+	snow_3h FLOAT(53), 
+	timezone_shift_seconds BIGINT, 
+	weather_time_unix BIGINT, 
+	weather_time_utc TEXT, 
+	sunrise_unix BIGINT, 
+	sunrise_utc TEXT, 
+	sunset_unix BIGINT, 
+	sunset_utc TEXT, 
+	station_country TEXT, 
+	station_type TEXT, 
+	city_id_openweather BIGINT, 
+	city_name_api TEXT, 
+	cod BIGINT, 
+	wind_compass TEXT, 
+	is_daytime BIGINT, 
+	temp_category TEXT, 
+	comfort_proxy FLOAT(53), 
+	has_rain BIGINT, 
+	has_snow BIGINT, 
+	air_time_unix BIGINT, 
+	air_time_utc TEXT, 
+	aqi BIGINT, 
+	pm2_5 FLOAT(53), 
+	pm10 FLOAT(53), 
+	co FLOAT(53), 
+	no FLOAT(53), 
+	no2 FLOAT(53), 
+	o3 FLOAT(53), 
+	so2 FLOAT(53), 
+	nh3 FLOAT(53), 
+	aqi_label TEXT, 
+	pm25_category TEXT, 
+	weather_datetime_utc TEXT, 
+	air_datetime_utc TEXT, 
+	year BIGINT, 
+	month BIGINT, 
+	day BIGINT, 
+	hour BIGINT, 
+	day_of_week BIGINT, 
+	is_weekend BIGINT, 
+	season TEXT, 
+	temp_humidity_interaction FLOAT(53), 
+	wind_pm25_interaction FLOAT(53), 
+	pressure_temp_interaction FLOAT(53), 
+	target_aqi_class BIGINT, 
+	target_pm25 FLOAT(53), 
+	target_pm10 FLOAT(53)
+)
+
+]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-04-26 10:35:28,985 | INFO | Starting ETL pipeline
+2026-04-26 10:35:29,006 | INFO | Extraction completed
+2026-04-26 10:35:29,023 | INFO | Transformation completed
+2026-04-26 10:35:29,404 | INFO | Data loaded into raw schema
+2026-04-26 10:35:29,405 | INFO | ETL pipeline successfully completed
+2026-04-26 14:40:06,664 | INFO | Starting ETL pipeline
+2026-04-26 14:40:06,683 | INFO | Extraction completed
+2026-04-26 14:40:06,700 | INFO | Transformation completed
+2026-04-26 14:40:10,976 | ERROR | Pipeline failed: (psycopg2.errors.DependentObjectsStillExist) cannot drop table raw.weather_air_quality because other objects depend on it
+DETAIL:  view staging_mart.mart_aqi_by_continent depends on table raw.weather_air_quality
+view staging_mart.mart_comfort_leaderboard depends on table raw.weather_air_quality
+view staging_mart.mart_capital_vs_non_capital depends on table raw.weather_air_quality
+view staging_mart.mart_city_pollution_rank depends on table raw.weather_air_quality
+view staging_mart.mart_pipeline_metrics depends on table raw.weather_air_quality
+view staging_mart.mart_ml_features depends on table raw.weather_air_quality
+view staging_mart.mart_wind_pm25_correlation depends on table raw.weather_air_quality
+view staging_marts.mart_comfort_leaderboard depends on table raw.weather_air_quality
+view staging_marts.mart_capital_vs_non_capital depends on table raw.weather_air_quality
+view staging_marts.mart_city_pollution_rank depends on table raw.weather_air_quality
+view staging_marts.mart_aqi_by_continent depends on table raw.weather_air_quality
+view staging_marts.mart_pipeline_metrics depends on table raw.weather_air_quality
+view staging_marts.mart_ml_features depends on table raw.weather_air_quality
+view staging_marts.mart_wind_pm25_correlation depends on table raw.weather_air_quality
+view staging.stg_weather depends on table raw.weather_air_quality
+HINT:  Use DROP ... CASCADE to drop the dependent objects too.
+
+[SQL: 
+DROP TABLE raw.weather_air_quality]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2026-04-26 14:42:28,594 | INFO | Starting ETL pipeline
+2026-04-26 14:42:28,607 | INFO | Extraction completed
+2026-04-26 14:42:28,618 | INFO | Transformation completed
+2026-04-26 14:42:32,795 | ERROR | Pipeline failed: (psycopg2.errors.DependentObjectsStillExist) cannot drop table raw.weather_air_quality because other objects depend on it
+DETAIL:  view staging_mart.mart_aqi_by_continent depends on table raw.weather_air_quality
+view staging_mart.mart_comfort_leaderboard depends on table raw.weather_air_quality
+view staging_mart.mart_capital_vs_non_capital depends on table raw.weather_air_quality
+view staging_mart.mart_city_pollution_rank depends on table raw.weather_air_quality
+view staging_mart.mart_pipeline_metrics depends on table raw.weather_air_quality
+view staging_mart.mart_ml_features depends on table raw.weather_air_quality
+view staging_mart.mart_wind_pm25_correlation depends on table raw.weather_air_quality
+view staging_marts.mart_comfort_leaderboard depends on table raw.weather_air_quality
+view staging_marts.mart_capital_vs_non_capital depends on table raw.weather_air_quality
+view staging_marts.mart_city_pollution_rank depends on table raw.weather_air_quality
+view staging_marts.mart_aqi_by_continent depends on table raw.weather_air_quality
+view staging_marts.mart_pipeline_metrics depends on table raw.weather_air_quality
+view staging_marts.mart_ml_features depends on table raw.weather_air_quality
+view staging_marts.mart_wind_pm25_correlation depends on table raw.weather_air_quality
+view staging.stg_weather depends on table raw.weather_air_quality
+HINT:  Use DROP ... CASCADE to drop the dependent objects too.
+
+[SQL: 
+DROP TABLE raw.weather_air_quality]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2026-04-26 14:42:35,786 | INFO | Starting ETL pipeline
+2026-04-26 14:42:35,801 | INFO | Extraction completed
+2026-04-26 14:42:35,812 | INFO | Transformation completed
+2026-04-26 14:42:40,000 | ERROR | Pipeline failed: (psycopg2.errors.DependentObjectsStillExist) cannot drop table raw.weather_air_quality because other objects depend on it
+DETAIL:  view staging_mart.mart_aqi_by_continent depends on table raw.weather_air_quality
+view staging_mart.mart_comfort_leaderboard depends on table raw.weather_air_quality
+view staging_mart.mart_capital_vs_non_capital depends on table raw.weather_air_quality
+view staging_mart.mart_city_pollution_rank depends on table raw.weather_air_quality
+view staging_mart.mart_pipeline_metrics depends on table raw.weather_air_quality
+view staging_mart.mart_ml_features depends on table raw.weather_air_quality
+view staging_mart.mart_wind_pm25_correlation depends on table raw.weather_air_quality
+view staging_marts.mart_comfort_leaderboard depends on table raw.weather_air_quality
+view staging_marts.mart_capital_vs_non_capital depends on table raw.weather_air_quality
+view staging_marts.mart_city_pollution_rank depends on table raw.weather_air_quality
+view staging_marts.mart_aqi_by_continent depends on table raw.weather_air_quality
+view staging_marts.mart_pipeline_metrics depends on table raw.weather_air_quality
+view staging_marts.mart_ml_features depends on table raw.weather_air_quality
+view staging_marts.mart_wind_pm25_correlation depends on table raw.weather_air_quality
+view staging.stg_weather depends on table raw.weather_air_quality
+HINT:  Use DROP ... CASCADE to drop the dependent objects too.
+
+[SQL: 
+DROP TABLE raw.weather_air_quality]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2026-04-26 14:47:35,486 | INFO | Starting ETL pipeline
+2026-04-26 14:47:35,500 | INFO | Extraction completed
+2026-04-26 14:47:35,510 | INFO | Transformation completed
+2026-04-26 14:47:39,692 | ERROR | Pipeline failed: (psycopg2.errors.DependentObjectsStillExist) cannot drop table raw.weather_air_quality because other objects depend on it
+DETAIL:  view staging_mart.mart_aqi_by_continent depends on table raw.weather_air_quality
+view staging_mart.mart_comfort_leaderboard depends on table raw.weather_air_quality
+view staging_mart.mart_capital_vs_non_capital depends on table raw.weather_air_quality
+view staging_mart.mart_city_pollution_rank depends on table raw.weather_air_quality
+view staging_mart.mart_pipeline_metrics depends on table raw.weather_air_quality
+view staging_mart.mart_ml_features depends on table raw.weather_air_quality
+view staging_mart.mart_wind_pm25_correlation depends on table raw.weather_air_quality
+view staging_marts.mart_comfort_leaderboard depends on table raw.weather_air_quality
+view staging_marts.mart_capital_vs_non_capital depends on table raw.weather_air_quality
+view staging_marts.mart_city_pollution_rank depends on table raw.weather_air_quality
+view staging_marts.mart_aqi_by_continent depends on table raw.weather_air_quality
+view staging_marts.mart_pipeline_metrics depends on table raw.weather_air_quality
+view staging_marts.mart_ml_features depends on table raw.weather_air_quality
+view staging_marts.mart_wind_pm25_correlation depends on table raw.weather_air_quality
+view staging.stg_weather depends on table raw.weather_air_quality
+HINT:  Use DROP ... CASCADE to drop the dependent objects too.
+
+[SQL: 
+DROP TABLE raw.weather_air_quality]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2026-04-26 14:49:56,222 | INFO | Starting ETL pipeline
+2026-04-26 14:49:56,237 | INFO | Extraction completed
+2026-04-26 14:49:56,248 | INFO | Transformation completed
+2026-04-26 14:49:58,760 | INFO | Starting ETL pipeline
+2026-04-26 14:49:58,772 | INFO | Extraction completed
+2026-04-26 14:49:58,782 | INFO | Transformation completed
+2026-04-26 14:50:00,430 | ERROR | Pipeline failed: (psycopg2.errors.DependentObjectsStillExist) cannot drop table raw.weather_air_quality because other objects depend on it
+DETAIL:  view staging_mart.mart_aqi_by_continent depends on table raw.weather_air_quality
+view staging_mart.mart_comfort_leaderboard depends on table raw.weather_air_quality
+view staging_mart.mart_capital_vs_non_capital depends on table raw.weather_air_quality
+view staging_mart.mart_city_pollution_rank depends on table raw.weather_air_quality
+view staging_mart.mart_pipeline_metrics depends on table raw.weather_air_quality
+view staging_mart.mart_ml_features depends on table raw.weather_air_quality
+view staging_mart.mart_wind_pm25_correlation depends on table raw.weather_air_quality
+view staging_marts.mart_comfort_leaderboard depends on table raw.weather_air_quality
+view staging_marts.mart_capital_vs_non_capital depends on table raw.weather_air_quality
+view staging_marts.mart_city_pollution_rank depends on table raw.weather_air_quality
+view staging_marts.mart_aqi_by_continent depends on table raw.weather_air_quality
+view staging_marts.mart_pipeline_metrics depends on table raw.weather_air_quality
+view staging_marts.mart_ml_features depends on table raw.weather_air_quality
+view staging_marts.mart_wind_pm25_correlation depends on table raw.weather_air_quality
+view staging.stg_weather depends on table raw.weather_air_quality
+HINT:  Use DROP ... CASCADE to drop the dependent objects too.
+
+[SQL: 
+DROP TABLE raw.weather_air_quality]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2026-04-26 14:50:02,944 | ERROR | Pipeline failed: (psycopg2.errors.DependentObjectsStillExist) cannot drop table raw.weather_air_quality because other objects depend on it
+DETAIL:  view staging_mart.mart_aqi_by_continent depends on table raw.weather_air_quality
+view staging_mart.mart_comfort_leaderboard depends on table raw.weather_air_quality
+view staging_mart.mart_capital_vs_non_capital depends on table raw.weather_air_quality
+view staging_mart.mart_city_pollution_rank depends on table raw.weather_air_quality
+view staging_mart.mart_pipeline_metrics depends on table raw.weather_air_quality
+view staging_mart.mart_ml_features depends on table raw.weather_air_quality
+view staging_mart.mart_wind_pm25_correlation depends on table raw.weather_air_quality
+view staging_marts.mart_comfort_leaderboard depends on table raw.weather_air_quality
+view staging_marts.mart_capital_vs_non_capital depends on table raw.weather_air_quality
+view staging_marts.mart_city_pollution_rank depends on table raw.weather_air_quality
+view staging_marts.mart_aqi_by_continent depends on table raw.weather_air_quality
+view staging_marts.mart_pipeline_metrics depends on table raw.weather_air_quality
+view staging_marts.mart_ml_features depends on table raw.weather_air_quality
+view staging_marts.mart_wind_pm25_correlation depends on table raw.weather_air_quality
+view staging.stg_weather depends on table raw.weather_air_quality
+HINT:  Use DROP ... CASCADE to drop the dependent objects too.
+
+[SQL: 
+DROP TABLE raw.weather_air_quality]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2026-04-26 16:15:23,202 | INFO | Starting ETL pipeline
+2026-04-26 16:15:23,231 | INFO | Extraction completed
+2026-04-26 16:15:23,256 | INFO | Transformation completed
+2026-04-26 16:15:27,489 | ERROR | Pipeline failed: This Connection is closed
+2026-04-26 16:15:49,684 | INFO | Starting ETL pipeline
+2026-04-26 16:15:49,703 | INFO | Extraction completed
+2026-04-26 16:15:49,719 | INFO | Transformation completed
+2026-04-26 16:15:53,864 | ERROR | Pipeline failed: This Connection is closed
+2026-04-26 16:16:57,284 | INFO | Starting ETL pipeline
+2026-04-26 16:16:57,304 | INFO | Extraction completed
+2026-04-26 16:16:57,324 | INFO | Transformation completed
+2026-04-26 16:17:00,425 | INFO | Starting ETL pipeline
+2026-04-26 16:17:00,442 | INFO | Extraction completed
+2026-04-26 16:17:00,454 | INFO | Transformation completed
+2026-04-26 16:17:01,479 | ERROR | Pipeline failed: This Connection is closed
+2026-04-26 16:17:04,594 | ERROR | Pipeline failed: This Connection is closed
+2026-04-26 16:21:00,083 | INFO | Starting ETL pipeline
+2026-04-26 16:21:00,102 | INFO | Extraction completed
+2026-04-26 16:21:00,117 | INFO | Transformation completed
+2026-04-26 16:21:04,263 | ERROR | Pipeline failed: This Connection is closed
+2026-04-26 16:22:56,566 | INFO | Starting ETL pipeline
+2026-04-26 16:22:56,584 | INFO | Extraction completed
+2026-04-26 16:22:56,604 | INFO | Transformation completed
+2026-04-26 16:22:57,110 | INFO | Data loaded into raw schema
+2026-04-26 16:22:57,111 | INFO | ETL pipeline successfully completed
+2026-04-26 16:23:19,957 | INFO | Starting ETL pipeline
+2026-04-26 16:23:19,977 | INFO | Extraction completed
+2026-04-26 16:23:19,993 | INFO | Transformation completed
+2026-04-26 16:23:20,654 | INFO | Data loaded into raw schema
+2026-04-26 16:23:20,655 | INFO | ETL pipeline successfully completed
+2026-04-27 10:16:36,138 | INFO | Starting ETL pipeline
+2026-04-27 10:16:36,161 | INFO | Extraction completed
+2026-04-27 10:16:36,177 | INFO | Transformation completed
+2026-04-27 10:16:36,625 | INFO | Data loaded into raw schema
+2026-04-27 10:16:36,625 | INFO | ETL pipeline successfully completed

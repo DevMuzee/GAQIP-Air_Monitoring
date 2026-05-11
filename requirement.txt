@@ -1,0 +1,6 @@
+pandas
+sqlalchemy
+psycopg2-binary
+python-dotenv
+dbt-core==1.7.14
+dbt-postgres==1.7.14
